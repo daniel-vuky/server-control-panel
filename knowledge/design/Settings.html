@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Settings – Server Control Panel</title>
@@ -19,7 +19,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 </helmet>
 <div style="position: relative; min-height: 100vh; background: radial-gradient(900px 640px at 8% 6%, rgba(56,92,255,0.34), transparent 62%), radial-gradient(760px 560px at 92% 14%, rgba(150,84,246,0.26), transparent 60%), radial-gradient(820px 620px at 70% 92%, rgba(20,184,166,0.22), transparent 60%), radial-gradient(600px 480px at 18% 78%, rgba(236,72,153,0.14), transparent 60%), linear-gradient(160deg, #070A14 0%, #0A0D18 55%, #060810 100%); color: #E7E9EC; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; display: flex; flex-wrap: wrap; align-items: stretch">
 
-  <nav aria-label="Điều hướng chính" style="flex: 1 1 220px; box-sizing: border-box; padding: 20px 14px; background: rgba(12,16,28,0.42); backdrop-filter: blur(44px) saturate(190%); -webkit-backdrop-filter: blur(44px) saturate(190%); border-right: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; gap: 28px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 24px 64px rgba(0,0,0,0.5)">
+  <nav aria-label="Main navigation" style="flex: 1 1 220px; box-sizing: border-box; padding: 20px 14px; background: rgba(12,16,28,0.42); backdrop-filter: blur(44px) saturate(190%); -webkit-backdrop-filter: blur(44px) saturate(190%); border-right: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; gap: 28px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 24px 64px rgba(0,0,0,0.5)">
     <div style="display: flex; align-items: center; gap: 10px; padding: 0 6px">
       <div aria-hidden="true" style="width: 30px; height: 30px; flex: none; border-radius: 12px; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 20px rgba(120,150,255,0.22); display: flex; align-items: center; justify-content: center">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="1.5"></rect><rect x="3" y="13" width="18" height="7" rx="1.5"></rect><path d="M7 7.5h.01M7 16.5h.01"></path></svg>
@@ -59,7 +59,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <div aria-hidden="true" style="width: 28px; height: 28px; flex: none; border-radius: 50%; background: rgba(255,255,255,0.15); color: #E7E9EC; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600">AD</div>
       <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
         <span style="font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">admin@company.vn</span>
-        <span style="font-size: 11.5px; color: #A6AEBB">Qua Cloudflare Access</span>
+        <span style="font-size: 11.5px; color: #A6AEBB">Via Cloudflare Access</span>
       </div>
     </div>
   </nav>
@@ -67,25 +67,25 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
   <main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 32px 56px; display: flex; flex-direction: column; gap: 18px; max-width: 1040px">
     <header style="display: flex; flex-direction: column; gap: 6px">
       <h1 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Settings</h1>
-      <p style="margin: 0; color: #A6AEBB; font-size: 13px">Workspace, Google Drive, kênh cảnh báo và mặc định backup</p>
+      <p style="margin: 0; color: #A6AEBB; font-size: 13px">Workspaces, Google Drive, alert channels and backup defaults</p>
     </header>
 
     <section aria-labelledby="ws-title" style="border-radius: 16px; background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); border: 1px solid rgba(255,255,255,0.10); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), inset 0 0 0 1px rgba(255,255,255,0.02), 0 10px 30px rgba(0,0,0,0.28)">
       <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 16px 18px; border-bottom: 1px solid rgba(255,255,255,0.10)">
         <div style="display: flex; flex-direction: column; gap: 4px">
           <h2 id="ws-title" style="margin: 0; font-size: 15px; font-weight: 600">Workspaces</h2>
-          <span style="font-size: 12.5px; color: #A6AEBB">Chỉ quét bên trong các thư mục này. Chặn <span style="font-family: 'JetBrains Mono', ui-monospace, monospace">..</span> và symlink trỏ ra ngoài.</span>
+          <span style="font-size: 12.5px; color: #A6AEBB">Only scans inside these folders. Blocks <span style="font-family: 'JetBrains Mono', ui-monospace, monospace">..</span> and symlinks pointing outside.</span>
         </div>
         <a href="Onboarding.html" style="height: 34px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(30,37,56,0.62); backdrop-filter: blur(44px) saturate(190%); -webkit-backdrop-filter: blur(44px) saturate(190%); color: #E7E9EC; text-decoration: none; display: flex; align-items: center; gap: 7px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 24px 64px rgba(0,0,0,0.5)">
-          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>Thêm workspace
+          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>Add workspace
         </a>
       </div>
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 14px 18px">
         <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 600">/home/deploy/projects</span>
-        <span style="font-size: 13px; color: #A6AEBB">Độ sâu 1 · 5 dự án theo dõi · 1 bỏ qua · quét lần cuối 09:42</span>
+        <span style="font-size: 13px; color: #A6AEBB">Depth 1 · 5 projects tracked · 1 ignored · last scanned 09:42</span>
         <div style="margin-left: auto; display: flex; gap: 8px">
-          <button type="button" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); background: transparent; color: #E7E9EC; cursor: pointer">Quét lại</button>
-          <button type="button" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,107,110,0.45); background: transparent; color: #FF8C8F; cursor: pointer">Xóa</button>
+          <button type="button" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); background: transparent; color: #E7E9EC; cursor: pointer">Rescan</button>
+          <button type="button" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,107,110,0.45); background: transparent; color: #FF8C8F; cursor: pointer">Remove</button>
         </div>
       </div>
     </section>
@@ -93,39 +93,39 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
     <section aria-labelledby="drive-title" style="border-radius: 16px; background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); border: 1px solid rgba(255,255,255,0.10); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), inset 0 0 0 1px rgba(255,255,255,0.02), 0 10px 30px rgba(0,0,0,0.28)">
       <div style="padding: 16px 18px; border-bottom: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; gap: 4px">
         <h2 id="drive-title" style="margin: 0; font-size: 15px; font-weight: 600">Google Drive</h2>
-        <span style="font-size: 12.5px; color: #A6AEBB">Chỉ có quyền trên file do app tạo. Token được mã hóa khi lưu.</span>
+        <span style="font-size: 12.5px; color: #A6AEBB">Access is limited to files created by the app. Tokens are encrypted at rest.</span>
       </div>
       <div style="padding: 16px 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px">
         <div style="display: flex; flex-direction: column; gap: 6px">
-          <span style="font-size: 12.5px; color: #A6AEBB">Tài khoản đã nối</span>
+          <span style="font-size: 12.5px; color: #A6AEBB">Connected account</span>
           <span style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3FCF8E"></span><span style="font-family: 'JetBrains Mono', ui-monospace, monospace">ops.backup@gmail.com</span></span>
         </div>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Thư mục đích
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Destination folder
           <select style="height: 38px; padding: 0 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.24); color: #E7E9EC; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px">
             <option>My Drive / server-backups</option>
-            <option>+ Tạo thư mục mới…</option>
+            <option>+ Create new folder…</option>
           </select>
         </label>
       </div>
       <div style="padding: 0 18px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
         <button type="button" onClick="{{testDrive}}" style="height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); background: rgba(30,37,56,0.62); backdrop-filter: blur(44px) saturate(190%); -webkit-backdrop-filter: blur(44px) saturate(190%); color: #E7E9EC; display: flex; align-items: center; gap: 8px; cursor: pointer; box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 24px 64px rgba(0,0,0,0.5)">
           <sc-if value="{{testing}}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="width: 12px; height: 12px; box-sizing: border-box; border: 2px solid #5AA7FF; border-right-color: transparent; border-radius: 50%; animation: scp-spin 0.8s linear infinite"></span></sc-if>
-          Kiểm tra kết nối
+          Test connection
         </button>
         <sc-if value="{{tested}}" hint-placeholder-val="{{ true }}">
           <span role="status" style="display: flex; align-items: center; gap: 7px; font-size: 13px; color: #3FCF8E">
             <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg>
-            Đã tải thử file 1 KB lên Drive và xóa lại
+            Uploaded a 1 KB test file to Drive and deleted it
           </span>
         </sc-if>
-        <button type="button" style="margin-left: auto; height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(255,107,110,0.45); background: transparent; color: #FF8C8F; cursor: pointer">Ngắt kết nối</button>
+        <button type="button" style="margin-left: auto; height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(255,107,110,0.45); background: transparent; color: #FF8C8F; cursor: pointer">Disconnect</button>
       </div>
     </section>
 
     <section aria-labelledby="alert-title" style="border-radius: 16px; background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); border: 1px solid rgba(255,255,255,0.10); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), inset 0 0 0 1px rgba(255,255,255,0.02), 0 10px 30px rgba(0,0,0,0.28)">
       <div style="padding: 16px 18px; border-bottom: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; gap: 4px">
-        <h2 id="alert-title" style="margin: 0; font-size: 15px; font-weight: 600">Cảnh báo</h2>
-        <span style="font-size: 12.5px; color: #A6AEBB">Gửi khi dự án chuyển Error, domain không phản hồi 2 lần, backup theo lịch lỗi, vượt ngưỡng 5 phút, Tunnel mất kết nối.</span>
+        <h2 id="alert-title" style="margin: 0; font-size: 15px; font-weight: 600">Alerts</h2>
+        <span style="font-size: 12.5px; color: #A6AEBB">Sent when a project enters Error, a domain fails to respond twice, a scheduled backup fails, a threshold is exceeded for 5 minutes, or the Tunnel disconnects.</span>
       </div>
       <div style="padding: 6px 18px">
         <sc-for list="{{channels}}" as="c" hint-placeholder-count="2">
@@ -134,42 +134,42 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
               <span style="font-weight: 500">{{c.name}}</span>
               <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px; color: #A6AEBB">{{c.target}}</span>
             </div>
-            <button type="button" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); background: transparent; color: #E7E9EC; cursor: pointer">Gửi thử</button>
-            <button type="button" role="switch" aria-checked="{{c.onStr}}" aria-label="Bật cảnh báo qua {{c.name}}" onClick="{{c.toggle}}" style="{{c.sw}}"><span style="{{c.knob}}"></span></button>
+            <button type="button" style="height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); background: transparent; color: #E7E9EC; cursor: pointer">Send test</button>
+            <button type="button" role="switch" aria-checked="{{c.onStr}}" aria-label="Enable alerts via {{c.name}}" onClick="{{c.toggle}}" style="{{c.sw}}"><span style="{{c.knob}}"></span></button>
           </div>
         </sc-for>
       </div>
       <div style="padding: 14px 18px 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 14px">
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Ngưỡng CPU
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">CPU threshold
           <span style="display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.24)"><input type="number" value="90" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #E7E9EC; font-family: 'JetBrains Mono', ui-monospace, monospace; color-scheme: dark"><span>%</span></span>
         </label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Ngưỡng RAM
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">RAM threshold
           <span style="display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.24)"><input type="number" value="90" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #E7E9EC; font-family: 'JetBrains Mono', ui-monospace, monospace; color-scheme: dark"><span>%</span></span>
         </label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Ngưỡng Disk
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Disk threshold
           <span style="display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.24)"><input type="number" value="85" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #E7E9EC; font-family: 'JetBrains Mono', ui-monospace, monospace; color-scheme: dark"><span>%</span></span>
         </label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Vượt liên tục
-          <span style="display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.24)"><input type="number" value="5" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #E7E9EC; font-family: 'JetBrains Mono', ui-monospace, monospace; color-scheme: dark"><span>phút</span></span>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Sustained for
+          <span style="display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.24)"><input type="number" value="5" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #E7E9EC; font-family: 'JetBrains Mono', ui-monospace, monospace; color-scheme: dark"><span>min</span></span>
         </label>
       </div>
     </section>
 
     <section aria-labelledby="bk-title" style="border-radius: 16px; background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); border: 1px solid rgba(255,255,255,0.10); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), inset 0 0 0 1px rgba(255,255,255,0.02), 0 10px 30px rgba(0,0,0,0.28)">
       <div style="padding: 16px 18px; border-bottom: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; gap: 4px">
-        <h2 id="bk-title" style="margin: 0; font-size: 15px; font-weight: 600">Mặc định backup</h2>
-        <span style="font-size: 12.5px; color: #A6AEBB">Áp cho dự án mới. Từng dự án vẫn chỉnh riêng trong tab Database &amp; Backup.</span>
+        <h2 id="bk-title" style="margin: 0; font-size: 15px; font-weight: 600">Backup defaults</h2>
+        <span style="font-size: 12.5px; color: #A6AEBB">Applies to new projects. Each project can still be configured individually in the Database &amp; Backup tab.</span>
       </div>
       <div style="padding: 16px 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 14px">
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Lịch
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Schedule
           <select style="height: 38px; padding: 0 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.24); color: #E7E9EC; font-size: 13px">
-            <option>Hằng ngày</option><option>Hằng tuần</option><option>Tắt</option>
+            <option>Daily</option><option>Weekly</option><option>Off</option>
           </select>
         </label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Giờ chạy
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Run time
           <input type="time" value="02:00" style="height: 38px; box-sizing: border-box; padding: 0 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.24); color: #E7E9EC; font-family: 'JetBrains Mono', ui-monospace, monospace; color-scheme: dark">
         </label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Số bản giữ lại
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: #A6AEBB">Copies to keep
           <input type="number" value="14" style="height: 38px; box-sizing: border-box; padding: 0 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(0,0,0,0.24); color: #E7E9EC; font-family: 'JetBrains Mono', ui-monospace, monospace; color-scheme: dark">
         </label>
       </div>
@@ -185,7 +185,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
         </sc-for>
       </div>
       <div style="padding: 12px 18px 18px; display: flex; justify-content: flex-end">
-        <button type="button" style="height: 38px; padding: 0 18px; border-radius: 999px; border: 0; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 20px rgba(120,150,255,0.22); font-weight: 600; cursor: pointer">Lưu thay đổi</button>
+        <button type="button" style="height: 38px; padding: 0 18px; border-radius: 999px; border: 0; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 20px rgba(120,150,255,0.22); font-weight: 600; cursor: pointer">Save changes</button>
       </div>
     </section>
   </main>
@@ -211,8 +211,8 @@ class Component extends DCLogic {
         mk('email', { name: 'Email', target: 'admin@company.vn, dev@company.vn' })
       ],
       opts: [
-        mk('gzip', { name: 'Nén gzip', desc: 'Giảm 70–85% dung lượng với dump SQL.' }),
-        mk('enc', { name: 'Mã hóa file backup', desc: 'Mã hóa trước khi tải lên Drive. Cần lưu passphrase ở nơi khác, mất là không khôi phục được.' })
+        mk('gzip', { name: 'Gzip compression', desc: 'Cuts SQL dump size by 70–85%.' }),
+        mk('enc', { name: 'Encrypt backup files', desc: 'Encrypts before uploading to Drive. Store the passphrase elsewhere: if it is lost, backups cannot be restored.' })
       ],
       testing: this.state.testing, tested: this.state.tested && !this.state.testing,
       testDrive: () => {

@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Terminal – shell trên web</title>
+<title>Terminal – web shell</title>
 <script src="./assets/dc-runtime.js"></script>
 </head>
 <body>
@@ -20,7 +20,7 @@ input[data-term]:focus-visible{outline:none}
 </helmet>
 <div style="position: relative; min-height: 100vh; background: radial-gradient(900px 640px at 8% 6%, rgba(56,92,255,0.34), transparent 62%), radial-gradient(760px 560px at 92% 14%, rgba(150,84,246,0.26), transparent 60%), radial-gradient(820px 620px at 70% 92%, rgba(20,184,166,0.22), transparent 60%), radial-gradient(600px 480px at 18% 78%, rgba(236,72,153,0.14), transparent 60%), linear-gradient(160deg, #070A14 0%, #0A0D18 55%, #060810 100%); color: #E7E9EC; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; display: flex; flex-wrap: wrap; align-items: stretch">
 
-  <nav aria-label="Điều hướng chính" style="flex: 1 1 220px; box-sizing: border-box; padding: 20px 14px; background: rgba(12,16,28,0.42); backdrop-filter: blur(44px) saturate(190%); -webkit-backdrop-filter: blur(44px) saturate(190%); border-right: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; gap: 28px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 24px 64px rgba(0,0,0,0.5)">
+  <nav aria-label="Main navigation" style="flex: 1 1 220px; box-sizing: border-box; padding: 20px 14px; background: rgba(12,16,28,0.42); backdrop-filter: blur(44px) saturate(190%); -webkit-backdrop-filter: blur(44px) saturate(190%); border-right: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; gap: 28px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 24px 64px rgba(0,0,0,0.5)">
     <div style="display: flex; align-items: center; gap: 10px; padding: 0 6px">
       <div aria-hidden="true" style="width: 30px; height: 30px; flex: none; border-radius: 12px; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 20px rgba(120,150,255,0.22); display: flex; align-items: center; justify-content: center">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="1.5"></rect><rect x="3" y="13" width="18" height="7" rx="1.5"></rect><path d="M7 7.5h.01M7 16.5h.01"></path></svg>
@@ -60,7 +60,7 @@ input[data-term]:focus-visible{outline:none}
       <div aria-hidden="true" style="width: 28px; height: 28px; flex: none; border-radius: 50%; background: rgba(255,255,255,0.15); color: #E7E9EC; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600">AD</div>
       <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
         <span style="font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">admin@company.vn</span>
-        <span style="font-size: 11.5px; color: #A6AEBB">Qua Cloudflare Access</span>
+        <span style="font-size: 11.5px; color: #A6AEBB">Via Cloudflare Access</span>
       </div>
     </div>
   </nav>
@@ -69,10 +69,10 @@ input[data-term]:focus-visible{outline:none}
     <header style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
       <div style="display: flex; flex-direction: column; gap: 6px">
         <h1 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Terminal</h1>
-        <p style="margin: 0; color: #A6AEBB; font-size: 13px">Shell trực tiếp trên prod-01 qua Cloudflare Tunnel · mọi phiên đều được ghi lại</p>
+        <p style="margin: 0; color: #A6AEBB; font-size: 13px">Live shell on prod-01 via Cloudflare Tunnel · every session is recorded</p>
       </div>
       <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
-        <label style="display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); color: #A6AEBB; font-size: 13px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.14)">Mở vào
+        <label style="display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); color: #A6AEBB; font-size: 13px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.14)">Open in
           <select value="{{target}}" onChange="{{pickTarget}}" style="background: transparent; border: 0; color: #E7E9EC; font-size: 13px; font-family: 'JetBrains Mono', ui-monospace, monospace">
             <option value="host">prod-01 · deploy</option>
             <option value="shop-api">shop-api-app-1</option>
@@ -81,17 +81,17 @@ input[data-term]:focus-visible{outline:none}
           </select>
         </label>
         <button type="button" onClick="{{newTab}}" style="height: 38px; padding: 0 16px; border-radius: 999px; border: 0; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 20px rgba(120,150,255,0.22); font-weight: 600; display: flex; align-items: center; gap: 7px; cursor: pointer">
-          <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>Phiên mới
+          <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>New session
         </button>
       </div>
     </header>
 
     <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
 
-      <section aria-label="Cửa sổ terminal" data-term-pane="" style="flex: 999 1 600px; min-width: 0; border-radius: 20px; border: 1px solid rgba(255,255,255,0.16); background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), 0 24px 64px rgba(0,0,0,0.45); overflow: hidden; display: flex; flex-direction: column">
+      <section aria-label="Terminal window" data-term-pane="" style="flex: 999 1 600px; min-width: 0; border-radius: 20px; border: 1px solid rgba(255,255,255,0.16); background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), 0 24px 64px rgba(0,0,0,0.45); overflow: hidden; display: flex; flex-direction: column">
 
         <div style="display: flex; align-items: center; gap: 6px; padding: 8px 8px 0; border-bottom: 1px solid rgba(255,255,255,0.10); overflow-x: auto">
-          <div role="tablist" aria-label="Phiên đang mở" style="display: flex; gap: 4px">
+          <div role="tablist" aria-label="Open sessions" style="display: flex; gap: 4px">
             <sc-for list="{{tabs}}" as="t" hint-placeholder-count="2">
               <div style="{{t.wrap}}">
                 <button type="button" role="tab" aria-selected="{{t.sel}}" onClick="{{t.pick}}" style="{{t.btn}}">
@@ -99,18 +99,18 @@ input[data-term]:focus-visible{outline:none}
                   <span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px">{{t.label}}</span>
                   <span style="font-size: 11.5px; color: #A6AEBB">{{t.sub}}</span>
                 </button>
-                <button type="button" aria-label="Đóng phiên {{t.label}}" onClick="{{t.close}}" style="width: 26px; height: 26px; margin-right: 4px; border: 0; border-radius: 999px; background: transparent; color: #A6AEBB; display: flex; align-items: center; justify-content: center; cursor: pointer">
+                <button type="button" aria-label="Close session {{t.label}}" onClick="{{t.close}}" style="width: 26px; height: 26px; margin-right: 4px; border: 0; border-radius: 999px; background: transparent; color: #A6AEBB; display: flex; align-items: center; justify-content: center; cursor: pointer">
                   <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg>
                 </button>
               </div>
             </sc-for>
           </div>
-          <button type="button" aria-label="Mở phiên mới" onClick="{{newTab}}" style="width: 30px; height: 30px; margin-bottom: 6px; flex: none; border: 0; border-radius: 999px; background: transparent; color: #C9CED6; display: flex; align-items: center; justify-content: center; cursor: pointer">
+          <button type="button" aria-label="Open a new session" onClick="{{newTab}}" style="width: 30px; height: 30px; margin-bottom: 6px; flex: none; border: 0; border-radius: 999px; background: transparent; color: #C9CED6; display: flex; align-items: center; justify-content: center; cursor: pointer">
             <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>
           </button>
           <div style="margin-left: auto; display: flex; gap: 4px; padding-bottom: 6px; flex: none">
-            <button type="button" onClick="{{clear}}" style="height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12); background: transparent; color: #C9CED6; font-size: 12.5px; cursor: pointer">Xóa màn hình</button>
-            <button type="button" onClick="{{disconnect}}" disabled="{{closed}}" style="height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,107,110,0.45); background: rgba(242,85,90,0.12); color: #FF8C8F; font-size: 12.5px; cursor: pointer">Ngắt kết nối</button>
+            <button type="button" onClick="{{clear}}" style="height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12); background: transparent; color: #C9CED6; font-size: 12.5px; cursor: pointer">Clear screen</button>
+            <button type="button" onClick="{{disconnect}}" disabled="{{closed}}" style="height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(255,107,110,0.45); background: rgba(242,85,90,0.12); color: #FF8C8F; font-size: 12.5px; cursor: pointer">Disconnect</button>
           </div>
         </div>
 
@@ -124,23 +124,23 @@ input[data-term]:focus-visible{outline:none}
             <sc-if value="{{open}}" hint-placeholder-val="{{ true }}">
               <label style="display: flex; align-items: baseline; white-space: nowrap">
                 <span style="color: #3FCF8E">{{user}}</span><span style="color: #A6AEBB">:</span><span style="color: #7FB8FF">{{cwd}}</span><span style="color: #A6AEBB; white-space: pre">$ </span>
-                <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Nhập lệnh</span>
+                <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Enter a command</span>
                 <input data-term="" ref="{{inRef}}" value="{{input}}" onChange="{{onInput}}" onKeyDown="{{onKey}}" autocomplete="off" spellcheck="false" style="flex: 1; min-width: 0; padding: 0; border: 0; background: transparent; color: #E7E9EC; caret-color: #3FCF8E; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; line-height: 1.6">
               </label>
             </sc-if>
             <sc-if value="{{closed}}" hint-placeholder-val="{{ false }}">
               <div style="margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-family: 'IBM Plex Sans', system-ui, sans-serif">
-                <span style="color: #A6AEBB">Phiên đã đóng.</span>
-                <button type="button" onClick="{{reconnect}}" style="height: 34px; padding: 0 16px; border-radius: 999px; border: 0; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF; font-weight: 600; cursor: pointer">Kết nối lại</button>
+                <span style="color: #A6AEBB">Session closed.</span>
+                <button type="button" onClick="{{reconnect}}" style="height: 34px; padding: 0 16px; border-radius: 999px; border: 0; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF; font-weight: 600; cursor: pointer">Reconnect</button>
               </div>
             </sc-if>
           </div>
         </sc-if>
         <sc-if value="{{noTab}}" hint-placeholder-val="{{ false }}">
           <div style="height: 560px; box-sizing: border-box; padding: 32px; background: rgba(0,0,0,0.42); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center">
-            <span style="font-weight: 600; font-size: 16px">Chưa có phiên nào</span>
-            <span style="color: #A6AEBB; max-width: 360px; line-height: 1.5">Chọn host hoặc container ở mục “Mở vào” rồi bấm Phiên mới.</span>
-            <button type="button" onClick="{{newTab}}" style="height: 38px; padding: 0 18px; border-radius: 999px; border: 0; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF; font-weight: 600; cursor: pointer">Phiên mới</button>
+            <span style="font-weight: 600; font-size: 16px">No sessions yet</span>
+            <span style="color: #A6AEBB; max-width: 360px; line-height: 1.5">Choose a host or container under “Open in”, then click New session.</span>
+            <button type="button" onClick="{{newTab}}" style="height: 38px; padding: 0 18px; border-radius: 999px; border: 0; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF; font-weight: 600; cursor: pointer">New session</button>
           </div>
         </sc-if>
 
@@ -149,14 +149,14 @@ input[data-term]:focus-visible{outline:none}
           <span>wss · 18 ms</span>
           <span>120×32</span>
           <span>UTF-8</span>
-          <span style="margin-left: auto">Tự ngắt sau 15 phút không thao tác</span>
+          <span style="margin-left: auto">Disconnects after 15 minutes of inactivity</span>
         </div>
       </section>
 
       <aside style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
         <section aria-labelledby="qc" style="padding: 16px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.10); background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), 0 10px 30px rgba(0,0,0,0.28); display: flex; flex-direction: column; gap: 10px">
-          <h2 id="qc" style="margin: 0; font-size: 14px; font-weight: 600">Lệnh nhanh</h2>
-          <p style="margin: 0; font-size: 12.5px; color: #A6AEBB">Bấm để chạy trong phiên đang mở</p>
+          <h2 id="qc" style="margin: 0; font-size: 14px; font-weight: 600">Quick commands</h2>
+          <p style="margin: 0; font-size: 12.5px; color: #A6AEBB">Click to run in the open session</p>
           <div style="display: flex; flex-direction: column; gap: 6px">
             <sc-for list="{{quick}}" as="q" hint-placeholder-count="6">
               <button type="button" onClick="{{q.run}}" disabled="{{closed}}" style="min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.12); background: rgba(0,0,0,0.24); color: #E7E9EC; text-align: left; display: flex; flex-direction: column; gap: 2px; cursor: pointer">
@@ -168,19 +168,19 @@ input[data-term]:focus-visible{outline:none}
         </section>
 
         <section aria-labelledby="ss" style="padding: 16px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.10); background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), 0 10px 30px rgba(0,0,0,0.28); display: flex; flex-direction: column; gap: 10px">
-          <h2 id="ss" style="margin: 0; font-size: 14px; font-weight: 600">Phiên hiện tại</h2>
+          <h2 id="ss" style="margin: 0; font-size: 14px; font-weight: 600">Current session</h2>
           <dl style="margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 14px; font-size: 13px">
-            <dt style="color: #A6AEBB">Người dùng</dt><dd style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace">{{user}}</dd>
-            <dt style="color: #A6AEBB">Mở bởi</dt><dd style="margin: 0">admin@company.vn</dd>
-            <dt style="color: #A6AEBB">Bắt đầu</dt><dd style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace">{{started}}</dd>
-            <dt style="color: #A6AEBB">sudo</dt><dd style="margin: 0">Tắt</dd>
-            <dt style="color: #A6AEBB">Ghi lại</dt><dd style="margin: 0">Có · xem trong <a href="Activity.html">Activity</a></dd>
+            <dt style="color: #A6AEBB">User</dt><dd style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace">{{user}}</dd>
+            <dt style="color: #A6AEBB">Opened by</dt><dd style="margin: 0">admin@company.vn</dd>
+            <dt style="color: #A6AEBB">Started</dt><dd style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace">{{started}}</dd>
+            <dt style="color: #A6AEBB">sudo</dt><dd style="margin: 0">Off</dd>
+            <dt style="color: #A6AEBB">Recorded</dt><dd style="margin: 0">Yes · see <a href="Activity.html">Activity</a></dd>
           </dl>
         </section>
 
         <div role="note" style="padding: 14px 16px; border-radius: 16px; border: 1px solid rgba(229,185,59,0.36); background: rgba(229,185,59,0.11); display: flex; flex-direction: column; gap: 6px">
-          <span style="font-weight: 600; color: #F7E2A6">Lệnh nguy hiểm bị chặn</span>
-          <span style="font-size: 13px; color: #E3D49E; line-height: 1.5"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace">rm -rf</span>, <span style="font-family: 'JetBrains Mono', ui-monospace, monospace">reboot</span>, <span style="font-family: 'JetBrains Mono', ui-monospace, monospace">shutdown</span>, <span style="font-family: 'JetBrains Mono', ui-monospace, monospace">mkfs</span> cần chạy qua trang Server để có bước xác nhận.</span>
+          <span style="font-weight: 600; color: #F7E2A6">Dangerous commands are blocked</span>
+          <span style="font-size: 13px; color: #E3D49E; line-height: 1.5"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace">rm -rf</span>, <span style="font-family: 'JetBrains Mono', ui-monospace, monospace">reboot</span>, <span style="font-family: 'JetBrains Mono', ui-monospace, monospace">shutdown</span>, <span style="font-family: 'JetBrains Mono', ui-monospace, monospace">mkfs</span> must be run from the Server page, which asks for confirmation.</span>
         </div>
       </aside>
     </div>
@@ -197,12 +197,12 @@ class Component extends DCLogic {
       target: 'host', input: '', hist: [], hi: -1, active: 't1',
       tabs: [
         { id: 't1', key: 'host', closed: false, started: '10:44', lines: [
-          { k: 'dim', t: 'Đã kết nối tới prod-01 qua Cloudflare Tunnel · phiên #a7f3 được ghi lại' },
+          { k: 'dim', t: 'Connected to prod-01 via Cloudflare Tunnel · session #a7f3 is recorded' },
           { k: 'dim', t: 'Last login: Wed Oct 28 10:31 2026' },
           { k: 'cmd', t: 'cd ~/projects/shop-api', cwd: '~' },
           { k: 'cmd', t: 'docker compose ps', cwd: '~/projects/shop-api' },
           { k: 'out', t: T.out['docker ps'] },
-          { k: 'dim', t: 'Gõ help để xem các lệnh có trong bản demo.' }
+          { k: 'dim', t: 'Type help to see the commands in this demo.' }
         ] },
         { id: 't2', key: 'blog', closed: false, started: '10:46', lines: [
           { k: 'dim', t: 'docker exec -it blog-wp-1 bash' },
@@ -221,7 +221,7 @@ class Component extends DCLogic {
         blog: { label: 'blog-wp-1', sub: 'container', user: 'root@blog-wp-1', cwd: '/var/www/html' }
       },
       out: {
-        'help': 'Lệnh có trong bản demo: ls, pwd, whoami, uptime, docker ps, docker compose logs, pm2 ls, df -h, free -h, clear, exit',
+        'help': 'Commands in this demo: ls, pwd, whoami, uptime, docker ps, docker compose logs, pm2 ls, df -h, free -h, clear, exit',
         'ls': 'README.md  docker-compose.yml  package.json  src/  .env',
         'whoami': '__user',
         'pwd': '__cwd',
@@ -246,7 +246,7 @@ class Component extends DCLogic {
     if (!cmd) {}
     else if (cmd === 'clear') wipe = true;
     else if (cmd === 'exit') { add.push({ k: 'dim', t: 'logout' }); closed = true; }
-    else if (/^(rm\s+-rf|reboot|shutdown|mkfs)/.test(cmd)) add.push({ k: 'warn', t: 'Bị chặn: lệnh này cần chạy qua trang Server để có bước xác nhận.' });
+    else if (/^(rm\s+-rf|reboot|shutdown|mkfs)/.test(cmd)) add.push({ k: 'warn', t: 'Blocked: this command must be run from the Server page, which asks for confirmation.' });
     else {
       const key = Object.keys(T.out).find(k => cmd === k || cmd.startsWith(k + ' ') || (k === 'docker ps' && cmd === 'docker compose ps'));
       if (key) { let o = T.out[key]; if (o === '__user') o = m.user.split('@')[0]; if (o === '__cwd') o = m.cwd; add.push({ k: 'out', t: o }); }
@@ -277,17 +277,17 @@ class Component extends DCLogic {
     const lines = tab ? tab.lines.map(l => ({ isCmd: l.k === 'cmd', text: l.t, user: m.user, cwd: l.cwd || m.cwd, style: STY[l.k] })) : [];
     const closed = !!(tab && tab.closed);
     const QUICK = [
-      ['docker compose ps', 'Container của dự án'],
-      ['docker compose logs --tail 50', 'Log gần nhất'],
-      ['pm2 ls', 'Tiến trình Node'],
-      ['df -h', 'Dung lượng ổ đĩa'],
-      ['free -h', 'Bộ nhớ'],
-      ['uptime', 'Thời gian chạy, load']
+      ['docker compose ps', 'Project containers'],
+      ['docker compose logs --tail 50', 'Latest logs'],
+      ['pm2 ls', 'Node processes'],
+      ['df -h', 'Disk usage'],
+      ['free -h', 'Memory'],
+      ['uptime', 'Uptime, load']
     ];
     return {
       tabs, lines, hasTab: !!tab, noTab: !tab, open: !!tab && !closed, closed,
       user: m.user, cwd: m.cwd, started: tab ? tab.started : '—', target: st.target, input: st.input,
-      statusLabel: !tab ? 'Không có phiên' : closed ? 'Đã ngắt' : 'Đã kết nối',
+      statusLabel: !tab ? 'No session' : closed ? 'Disconnected' : 'Connected',
       statusStyle: `display: flex; align-items: center; gap: 6px; color: ${tab && !closed ? '#8FE3B9' : '#A6AEBB'}`,
       statusDot: `width: 7px; height: 7px; border-radius: 50%; background: ${tab && !closed ? '#3FCF8E' : '#9AA3AF'}`,
       quick: QUICK.map(([cmd, desc]) => ({ cmd, desc, run: () => this.run(cmd) })),
@@ -314,12 +314,12 @@ class Component extends DCLogic {
         const now = new Date();
         const hh = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
         this.setState(s => ({ active: id, input: '', tabs: s.tabs.concat({ id, key: s.target, closed: false, started: hh, lines: [
-          { k: 'dim', t: s.target === 'host' ? 'Đã kết nối tới prod-01 · phiên mới được ghi lại' : 'docker exec -it ' + tm.label + ' sh' }
+          { k: 'dim', t: s.target === 'host' ? 'Connected to prod-01 · the new session is recorded' : 'docker exec -it ' + tm.label + ' sh' }
         ] }) }));
       },
       clear: () => { if (tab) this.patch(tab.id, t => ({ ...t, lines: [] })); },
-      disconnect: () => { if (tab) this.patch(tab.id, t => ({ ...t, closed: true, lines: t.lines.concat({ k: 'dim', t: 'Đã ngắt kết nối bởi admin@company.vn' }) })); },
-      reconnect: () => { if (tab) this.patch(tab.id, t => ({ ...t, closed: false, lines: t.lines.concat({ k: 'dim', t: 'Đã kết nối lại · phiên mới được ghi lại' }) })); }
+      disconnect: () => { if (tab) this.patch(tab.id, t => ({ ...t, closed: true, lines: t.lines.concat({ k: 'dim', t: 'Disconnected by admin@company.vn' }) })); },
+      reconnect: () => { if (tab) this.patch(tab.id, t => ({ ...t, closed: false, lines: t.lines.concat({ k: 'dim', t: 'Reconnected · the new session is recorded' }) })); }
     };
   }
 }
