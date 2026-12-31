@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Activity – nhật ký và cảnh báo</title>
+<title>Activity – log and alerts</title>
 <script src="./assets/dc-runtime.js"></script>
 </head>
 <body>
@@ -18,7 +18,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 </helmet>
 <div style="position: relative; min-height: 100vh; background: radial-gradient(900px 640px at 8% 6%, rgba(56,92,255,0.34), transparent 62%), radial-gradient(760px 560px at 92% 14%, rgba(150,84,246,0.26), transparent 60%), radial-gradient(820px 620px at 70% 92%, rgba(20,184,166,0.22), transparent 60%), radial-gradient(600px 480px at 18% 78%, rgba(236,72,153,0.14), transparent 60%), linear-gradient(160deg, #070A14 0%, #0A0D18 55%, #060810 100%); color: #E7E9EC; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; display: flex; flex-wrap: wrap; align-items: stretch">
 
-  <nav aria-label="Điều hướng chính" style="flex: 1 1 220px; box-sizing: border-box; padding: 20px 14px; background: rgba(12,16,28,0.42); backdrop-filter: blur(44px) saturate(190%); -webkit-backdrop-filter: blur(44px) saturate(190%); border-right: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; gap: 28px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 24px 64px rgba(0,0,0,0.5)">
+  <nav aria-label="Main navigation" style="flex: 1 1 220px; box-sizing: border-box; padding: 20px 14px; background: rgba(12,16,28,0.42); backdrop-filter: blur(44px) saturate(190%); -webkit-backdrop-filter: blur(44px) saturate(190%); border-right: 1px solid rgba(255,255,255,0.10); display: flex; flex-direction: column; gap: 28px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 24px 64px rgba(0,0,0,0.5)">
     <div style="display: flex; align-items: center; gap: 10px; padding: 0 6px">
       <div aria-hidden="true" style="width: 30px; height: 30px; flex: none; border-radius: 12px; background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(222,228,240,0.88)); color: #0A0C0F; box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 20px rgba(120,150,255,0.22); display: flex; align-items: center; justify-content: center">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="1.5"></rect><rect x="3" y="13" width="18" height="7" rx="1.5"></rect><path d="M7 7.5h.01M7 16.5h.01"></path></svg>
@@ -58,7 +58,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <div aria-hidden="true" style="width: 28px; height: 28px; flex: none; border-radius: 50%; background: rgba(255,255,255,0.15); color: #E7E9EC; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600">AD</div>
       <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
         <span style="font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">admin@company.vn</span>
-        <span style="font-size: 11.5px; color: #A6AEBB">Qua Cloudflare Access</span>
+        <span style="font-size: 11.5px; color: #A6AEBB">Via Cloudflare Access</span>
       </div>
     </div>
   </nav>
@@ -67,17 +67,17 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
     <header style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
       <div style="display: flex; flex-direction: column; gap: 6px">
         <h1 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Activity</h1>
-        <p style="margin: 0; color: #A6AEBB; font-size: 13px">Ai làm gì, trên dự án nào, kết quả ra sao · kèm cảnh báo hệ thống</p>
+        <p style="margin: 0; color: #A6AEBB; font-size: 13px">Who did what, on which project, and the outcome · plus system alerts</p>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 10px">
-        <div role="group" aria-label="Lọc loại sự kiện" style="display: flex; padding: 3px; border-radius: 12px; background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); border: 1px solid rgba(255,255,255,0.16); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), inset 0 0 0 1px rgba(255,255,255,0.02), 0 10px 30px rgba(0,0,0,0.28)">
+        <div role="group" aria-label="Filter by event type" style="display: flex; padding: 3px; border-radius: 12px; background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); border: 1px solid rgba(255,255,255,0.16); box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), inset 0 0 0 1px rgba(255,255,255,0.02), 0 10px 30px rgba(0,0,0,0.28)">
           <sc-for list="{{chips}}" as="c" hint-placeholder-count="4">
             <button type="button" aria-pressed="{{c.sel}}" onClick="{{c.pick}}" style="{{c.style}}">{{c.label}}</button>
           </sc-for>
         </div>
-        <label style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); color: #A6AEBB; font-size: 13px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), inset 0 0 0 1px rgba(255,255,255,0.02), 0 10px 30px rgba(0,0,0,0.28)">Dự án
+        <label style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 10px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: rgba(24,30,46,0.46); backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%); color: #A6AEBB; font-size: 13px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.14), inset 0 0 0 1px rgba(255,255,255,0.02), 0 10px 30px rgba(0,0,0,0.28)">Project
           <select style="background: transparent; border: 0; color: #E7E9EC; font-size: 13px">
-            <option>Tất cả</option><option>shop-api</option><option>shop-web</option><option>crm</option><option>landing</option><option>blog</option>
+            <option>All</option><option>shop-api</option><option>shop-web</option><option>crm</option><option>landing</option><option>blog</option>
           </select>
         </label>
       </div>
@@ -120,28 +120,28 @@ class Component extends DCLogic {
   renderVals() {
     const f = this.state.f;
     const RES = {
-      ok: ['Thành công', '#3FCF8E', 'rgba(63,207,142,0.12)'],
-      fail: ['Thất bại', '#FF8C8F', 'rgba(242,85,90,0.14)'],
-      run: ['Đang chạy', '#7FB8FF', 'rgba(76,155,245,0.14)'],
-      sent: ['Đã gửi cảnh báo', '#F2CF6B', 'rgba(229,185,59,0.13)'],
-      info: ['Hoàn tất', '#C9CED6', 'rgba(154,163,175,0.12)']
+      ok: ['Succeeded', '#3FCF8E', 'rgba(63,207,142,0.12)'],
+      fail: ['Failed', '#FF8C8F', 'rgba(242,85,90,0.14)'],
+      run: ['Running', '#7FB8FF', 'rgba(76,155,245,0.14)'],
+      sent: ['Alert sent', '#F2CF6B', 'rgba(229,185,59,0.13)'],
+      info: ['Done', '#C9CED6', 'rgba(154,163,175,0.12)']
     };
     const KIND = { alert: ['#FF8C8F', 'rgba(242,85,90,0.14)'], backup: ['#7FB8FF', 'rgba(76,155,245,0.12)'], action: ['#C9CED6', 'rgba(255,255,255,0.09)'] };
     const D = [
-      { label: 'Hôm nay · 28/10', items: [
-        ['10:42', 'backup', 'admin@company.vn', 'bắt đầu backup', 'crm', 'crm_db · thủ công · đang tải lên Drive', 'run'],
-        ['10:31', 'alert', 'Hệ thống', 'phát hiện lỗi ở', 'blog', 'blog-wp-1 exit code 1, restart 14 lần trong 1 giờ · gửi Telegram', 'sent'],
-        ['10:12', 'action', 'dev@company.vn', 'đã restart', 'shop-web', 'pm2 restart shop-web · 4s', 'ok'],
-        ['09:42', 'action', 'admin@company.vn', 'quét lại workspace', '/home/deploy/projects', 'Không có dự án mới · 30 thư mục', 'info'],
-        ['08:15', 'alert', 'Hệ thống', 'CPU vượt ngưỡng trên', 'prod-01', '92% liên tục 5 phút (ngưỡng 90%) · gửi Telegram, email', 'sent'],
-        ['02:00', 'backup', 'Lịch', 'backup', 'shop-api', 'shop_production · 84,2 MB · 41s', 'ok'],
-        ['02:00', 'backup', 'Lịch', 'backup', 'blog', 'wordpress · 12,6 MB · 9s', 'ok']
+      { label: 'Today · 28/10', items: [
+        ['10:42', 'backup', 'admin@company.vn', 'started a backup of', 'crm', 'crm_db · manual · uploading to Drive', 'run'],
+        ['10:31', 'alert', 'System', 'detected an error in', 'blog', 'blog-wp-1 exit code 1, restarted 14 times in 1 hour · sent via Telegram', 'sent'],
+        ['10:12', 'action', 'dev@company.vn', 'restarted', 'shop-web', 'pm2 restart shop-web · 4s', 'ok'],
+        ['09:42', 'action', 'admin@company.vn', 'rescanned workspace', '/home/deploy/projects', 'No new projects · 30 folders', 'info'],
+        ['08:15', 'alert', 'System', 'CPU exceeded threshold on', 'prod-01', '92% sustained for 5 min (threshold 90%) · sent via Telegram, email', 'sent'],
+        ['02:00', 'backup', 'Schedule', 'backed up', 'shop-api', 'shop_production · 84.2 MB · 41s', 'ok'],
+        ['02:00', 'backup', 'Schedule', 'backed up', 'blog', 'wordpress · 12.6 MB · 9s', 'ok']
       ] },
-      { label: 'Hôm qua · 27/10', items: [
-        ['16:12', 'backup', 'admin@company.vn', 'backup', 'shop-api', 'shop_production · 84,0 MB · 39s', 'ok'],
-        ['14:05', 'action', 'dev@company.vn', 'đã dừng', 'landing', 'kill node (landing) · domain landing.company.vn ngừng phục vụ', 'ok'],
-        ['02:01', 'backup', 'Lịch', 'backup', 'crm', 'Lỗi ở bước Dump: sai mật khẩu DB, kiểm tra MYSQL_PASSWORD trong .env', 'fail'],
-        ['02:01', 'alert', 'Hệ thống', 'backup theo lịch thất bại ở', 'crm', 'Gửi Telegram, email', 'sent']
+      { label: 'Yesterday · 27/10', items: [
+        ['16:12', 'backup', 'admin@company.vn', 'backed up', 'shop-api', 'shop_production · 84.0 MB · 39s', 'ok'],
+        ['14:05', 'action', 'dev@company.vn', 'stopped', 'landing', 'kill node (landing) · domain landing.company.vn no longer served', 'ok'],
+        ['02:01', 'backup', 'Schedule', 'backed up', 'crm', 'Failed at Dump: wrong DB password, check MYSQL_PASSWORD in .env', 'fail'],
+        ['02:01', 'alert', 'System', 'scheduled backup failed for', 'crm', 'Sent via Telegram, email', 'sent']
       ] }
     ];
     const keep = k => f === 'all' || f === k;
@@ -157,7 +157,7 @@ class Component extends DCLogic {
         rowStyle: `display: grid; grid-template-columns: 56px 28px minmax(0, 1fr) auto; gap: 14px; align-items: start; padding: 14px 16px; border-top: ${idx === 0 ? '0' : '1px solid rgba(255,255,255,0.07)'}; background: ${kind === 'alert' ? 'rgba(242,85,90,0.04)' : 'transparent'}`
       }))
     })).filter(d => d.items.length);
-    const chips = [['all', 'Tất cả'], ['action', 'Thao tác'], ['backup', 'Backup'], ['alert', 'Cảnh báo']].map(([k, label]) => ({
+    const chips = [['all', 'All'], ['action', 'Actions'], ['backup', 'Backups'], ['alert', 'Alerts']].map(([k, label]) => ({
       label, sel: f === k ? 'true' : 'false', pick: () => this.setState({ f: k }),
       style: `height: 28px; padding: 0 12px; border-radius: 10px; border: 0; cursor: pointer; font-size: 13px; background: ${f === k ? 'rgba(255,255,255,0.15)' : 'transparent'}; color: ${f === k ? '#FFFFFF' : '#A6AEBB'}`
     }));
